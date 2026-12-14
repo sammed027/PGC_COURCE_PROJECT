@@ -1,0 +1,4 @@
+experiment,timestamp_utc,scheduler_name,execution_device,num_trials,requests_per_trial,total_completed,total_failed,all_trials_accounted,throughput_mean,throughput_std,waiting_ms_mean,waiting_ms_std,exec_call_ms_mean,exec_call_ms_std,max_queue_mean,avg_queue_mean,jains_fairness_mean,weighted_fairness_mean
+D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,FCFS,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),5,1500,7500,0,True,1266.471,84.923,594.0585,58.7042,0.72,0.0468,1500.0,751.04,1.0,0.925926
+D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),5,1500,7500,0,True,1243.567,84.145,580.6514,43.3425,0.7323,0.0473,1500.0,747.11,1.0,0.925926
+D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,Weighted Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),5,1500,7500,0,True,1276.509,86.364,566.6619,40.9915,0.7154,0.0516,1500.0,747.48,1.0,0.925926

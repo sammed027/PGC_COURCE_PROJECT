@@ -1,0 +1,4 @@
+experiment,timestamp_utc,scheduler_name,execution_device,seed,decision_window,total_workload_requests,completed_requests,failed_requests,accounting_valid,window_model_a_dispatches,window_model_b_dispatches,window_model_c_dispatches,wrr_weights,jains_fairness_index,weighted_fairness_index,full_run_throughput_req_per_sec,full_run_avg_waiting_ms,full_run_avg_exec_call_ms
+A_Fairness_Stress_Test,2026-12-14T18:34:00.084523+00:00,FCFS,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),42,40,120,120,0,True,40,0,0,2:1:1,0.333333,0.333333,5556.276,10.8856,0.1604
+A_Fairness_Stress_Test,2026-12-14T18:34:00.084523+00:00,Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),42,40,120,120,0,True,14,13,13,2:1:1,0.998752,0.937984,5115.722,12.459,0.1771
+A_Fairness_Stress_Test,2026-12-14T18:34:00.084523+00:00,Weighted Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),42,40,120,120,0,True,20,10,10,2:1:1,0.888889,1.0,4781.848,12.6675,0.1881
