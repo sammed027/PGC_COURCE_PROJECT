@@ -1,16 +1,7 @@
 experiment,timestamp_utc,trial_id,seed,scheduler_name,execution_device,expected_requests,completed_requests,failed_requests,accounting_valid,elapsed_sec,throughput_req_per_sec,avg_waiting_time_ms,avg_execution_call_time_ms,max_sampled_queue_length,avg_sampled_queue_length,jains_fairness_index,weighted_fairness_index
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,1,701,FCFS,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.3232,1133.574,695.8582,0.794,1500,756.136,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,1,701,Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.3293,1128.431,630.1714,0.8013,1500,746.002,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,1,701,Weighted Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.2981,1155.542,623.7805,0.7934,1500,747.199,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,2,702,FCFS,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.1954,1254.797,581.6864,0.7239,1500,748.951,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,2,702,Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.1653,1287.235,552.4834,0.7078,1500,746.305,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,2,702,Weighted Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.1023,1360.753,528.9977,0.669,1500,747.389,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,3,703,FCFS,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.1297,1327.782,567.5403,0.6865,1500,751.912,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,3,703,Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.2708,1180.315,625.8615,0.7616,1500,749.182,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,3,703,Weighted Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.1539,1299.965,557.0399,0.6984,1500,747.818,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,4,704,FCFS,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.1096,1351.832,545.4794,0.6737,1500,749.51,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,4,704,Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.1386,1317.362,545.1997,0.6927,1500,747.097,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,4,704,Weighted Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.1159,1344.245,530.9305,0.6762,1500,747.109,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,5,705,FCFS,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.1864,1264.369,579.7281,0.7218,1500,748.684,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,5,705,Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.1499,1304.492,549.5409,0.698,1500,746.946,1.0,0.925926
-D_Repeated_High_Contention,2026-12-14T15:02:07.731093+00:00,5,705,Weighted Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),1500,1500,0,True,1.2275,1222.041,592.5609,0.7398,1500,747.899,1.0,0.925926
+D_Repeated_High_Contention,2026-12-14T19:48:35.446379+00:00,1,701,FCFS,CPU (Apple A18 Pro),20,20,0,True,0.0021,9587.153,1.3127,0.0785,20,11.364,0.995025,0.933162
+D_Repeated_High_Contention,2026-12-14T19:48:35.446379+00:00,1,701,Round Robin,CPU (Apple A18 Pro),20,20,0,True,0.0026,7715.18,1.418,0.0972,20,11.364,0.995025,0.933162
+D_Repeated_High_Contention,2026-12-14T19:48:35.446379+00:00,1,701,Weighted Round Robin,CPU (Apple A18 Pro),20,20,0,True,0.0013,15467.904,0.6961,0.0478,20,11.364,0.995025,0.933162
+D_Repeated_High_Contention,2026-12-14T19:48:35.446379+00:00,2,702,FCFS,CPU (Apple A18 Pro),20,20,0,True,0.0013,15027.233,0.739,0.0477,20,11.364,0.995025,0.933162
+D_Repeated_High_Contention,2026-12-14T19:48:35.446379+00:00,2,702,Round Robin,CPU (Apple A18 Pro),20,20,0,True,0.002,9766.817,1.0638,0.0787,20,11.364,0.995025,0.933162
+D_Repeated_High_Contention,2026-12-14T19:48:35.446379+00:00,2,702,Weighted Round Robin,CPU (Apple A18 Pro),20,20,0,True,0.0013,14910.074,0.6822,0.0508,20,11.364,0.995025,0.933162

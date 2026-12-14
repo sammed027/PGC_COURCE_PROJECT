@@ -1,4 +1,4 @@
 experiment,timestamp_utc,scheduler_name,execution_device,seed,arrival_duration_sec,expected_requests,completed_requests,failed_requests,accounting_valid,elapsed_sec,throughput_req_per_sec,avg_waiting_time_ms,p95_waiting_time_ms,avg_execution_call_time_ms,max_sampled_queue_length,avg_sampled_queue_length,jains_fairness_index,weighted_fairness_index,dispatches_model_a,dispatches_model_b,dispatches_model_c
-B_Realistic_Arrivals,2026-12-14T15:02:00.398204+00:00,FCFS,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),123,2.0,240,240,0,True,2.0057,119.658,1.3855,8.2134,1.64,4,0.44,1.0,0.925926,80,80,80
-B_Realistic_Arrivals,2026-12-14T15:02:00.398204+00:00,Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),123,2.0,240,240,0,True,2.003,119.819,0.96,3.7405,1.5055,5,0.417,1.0,0.925926,80,80,80
-B_Realistic_Arrivals,2026-12-14T15:02:00.398204+00:00,Weighted Round Robin,GPU.0 (Intel(R) Iris(R) Xe Graphics (iGPU)),123,2.0,240,240,0,True,2.0022,119.867,0.9133,1.9721,1.4316,3,0.391,1.0,0.925926,80,80,80
+B_Realistic_Arrivals,2026-12-14T19:48:29.369814+00:00,FCFS,CPU (Apple A18 Pro),123,2.0,240,240,0,True,2.0008,119.95,0.1432,0.5758,0.2094,3,0.3,1.0,0.925926,80,80,80
+B_Realistic_Arrivals,2026-12-14T19:48:29.369814+00:00,Round Robin,CPU (Apple A18 Pro),123,2.0,240,240,0,True,2.0009,119.944,0.2024,0.4826,0.2816,3,0.294,1.0,0.925926,80,80,80
+B_Realistic_Arrivals,2026-12-14T19:48:29.369814+00:00,Weighted Round Robin,CPU (Apple A18 Pro),123,2.0,240,240,0,True,2.0009,119.947,0.1414,0.4505,0.286,3,0.283,1.0,0.925926,80,80,80
